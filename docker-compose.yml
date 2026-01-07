@@ -1,0 +1,11 @@
+services:
+  idea-mcp:
+    build: .
+    image: idea-mcp
+    stdin_open: true
+    tty: true
+    volumes:
+      - idea-data:/app/data
+
+volumes:
+  idea-data:
